@@ -1,4 +1,3 @@
-<script>
 $(document).ready(function(){
   $('.slider-home-noticias').slick({
     dots: true,
@@ -76,5 +75,3 @@ $(document).ready(function(){
 		}
 
   });
-
-</script>
